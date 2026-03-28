@@ -1,0 +1,45 @@
+import React from "react"; import { motion } from "framer-motion"; import { Card, CardContent } from "@/components/ui/card"; import { Button } from "@/components/ui/button";
+
+export default function Website() { return ( <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 text-white p-6"> {/* Header */} <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="max-w-6xl mx-auto" > <h1 className="text-4xl font-bold mb-2">Nicky's Website</h1> <p className="text-slate-300 mb-8"> Welcome to my first website. Built with ChatGPT 🚀 </p>
+
+{/* Cards */}
+    <div className="grid md:grid-cols-3 gap-6">
+      <Card className="bg-slate-800 border-none rounded-2xl shadow-lg">
+        <CardContent className="p-6">
+          <h2 className="text-xl font-semibold mb-2">Forex Trading</h2>
+          <p className="text-slate-400 mb-4">
+            Learn about trading XAUUSD and forex strategies.
+          </p>
+          <Button className="w-full">Learn More</Button>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-slate-800 border-none rounded-2xl shadow-lg">
+        <CardContent className="p-6">
+          <h2 className="text-xl font-semibold mb-2">Predictions</h2>
+          <p className="text-slate-400 mb-4">
+            Football predictions and analysis.
+          </p>
+          <Button className="w-full">View Predictions</Button>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-slate-800 border-none rounded-2xl shadow-lg">
+        <CardContent className="p-6">
+          <h2 className="text-xl font-semibold mb-2">Contact</h2>
+          <p className="text-slate-400 mb-4">
+            Get in touch with me.
+          </p>
+          <Button className="w-full">Contact Me</Button>
+        </CardContent>
+      </Card>
+    </div>
+
+    {/* Footer */}
+    <div className="mt-12 text-center text-slate-400">
+      © 2026 Nicky Ncube. All rights reserved.
+    </div>
+  </motion.div>
+</div>
+
+); }
